@@ -19,5 +19,10 @@
 `);`<br/>
 <br/>
 
-### Привет запуска шаблона компонента из файла controller.php<br/>
+### Пример запуска шаблона компонента из файла controller.php<br/>
 `$this->template->show($arRes, $this->arParam);`<br/>
+<br/>
+### Пример вывода текста из языкового файла в шаблоне компонента<br/>
+`<?=$this->lang->GetMessage('del-user');?>`<br/>
+<br/>
+<br/>

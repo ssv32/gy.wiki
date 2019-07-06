@@ -3,7 +3,7 @@
 Компоненты нельзя (не рекомендуется) отдельно вызвать из браузера либо подключить include без подключения ядра gy php framework.<br/>
 <br/>
 Например компонент users_all_tables - выводит всех пользователей в админке gy php framework, его структура: <br/>
-/gy/component/users_all_tables/controller.php - тут выполняются действия и запускается шаблон. к контроллеру подключается файл мождели<br/>
+/gy/component/users_all_tables/controller.php - тут выполняются действия и запускается шаблон. к контроллеру может подключаться файл модели<br/>
 /gy/component/users_all_tables//teplates/0/template.php - это шаблон компонента<br/>
 /gy/component/users_all_tables//teplates/0/lang_template.php - это языковой файл компонента, он доступен в шаблне, можно хранить тексты для разных языков<br/>
 <br/>

@@ -23,5 +23,8 @@
 `⋅⋅⋅⋅$cache->setCacheData($arResult); // запись данных в кеш `<br/>
 `}`<br/><br/>
 
+Также есть метод сброса кеша для текущего обьекта кеша, т.е. после инициализации clearThisCache().
+Все методы можно посмотреть в исходниках тут - gy/classes/cacheFiles.php
+
 ### Пример файла с кешем
 `<? $cacheData = '{"data":{"ITEMS":{"1":{"id":"1","id_container_data":"1","id_element_container_data":"1","id_property_container_data":"1","value":"\u041f\u0440\u0438\u0432\u0435\u0442 \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u044c, \u0442\u0435\u0431\u044f \u043f\u0440\u0438\u0432\u0435\u0442\u0441\u0442\u0432\u0443\u0435\u0442 gy php framework\n \u0438 \u0442\u0435\u043a\u0441\u0442 \u043f\u043e\u043a\u0430\u0437\u0430\u043d \u0438\u0437 \u0435\u0433\u043e \u043a\u043e\u043d\u0442\u0435\u043d\u0442\u043d\u043e\u0439 \u0447\u0430\u0441\u0442\u0438!!!"}}},"createTime":1575221651,"cacheTime":86400}';`

@@ -24,6 +24,9 @@
 - `containerdata` - для работы с контейнерами данных ;
 - `filemodule` - для работы со страницами сайта.
 
+[<-- Оглавление](https://github.com/ssv32/gy/wiki)
+
+
 -----
 (en):
 # 12. Modules
@@ -50,4 +53,7 @@ The modules have the following structure (these are sections and files in the mo
 Currently implemented modules:
 - `containerdata` - for working with data containers;
 - `filemodule` - for working with site pages.
+
+
+[<-- Home](https://github.com/ssv32/gy/wiki)
 

@@ -21,7 +21,7 @@
 [14. Как добавить любую базу данных в gy](https://github.com/ssv32/gy/wiki/14.-%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%BB%D1%8E%D0%B1%D1%83%D1%8E-%D0%B1%D0%B0%D0%B7%D1%83-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B2-gy-%7C--How-to-add-any-database-to-gy)<br/>
 [15. Работа со страницами сайта](https://github.com/ssv32/gy/wiki/15.-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81%D0%BE-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%D0%BC%D0%B8-%D1%81%D0%B0%D0%B9%D1%82%D0%B0-%7C-Working-with-site-pages-(Website-page-builder))<br/>
 [16. Автозагрузка классов](https://github.com/ssv32/gy/wiki/16.-%D0%90%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2-%7C-Class-autoloading)<br/>
-
+[17. 404 страница и защита админки (открытие админки по уникальной ссылке)](https://github.com/ssv32/gy/wiki/17.-404-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-%D0%B8-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0-%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%BA%D0%B8-(%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B8%D0%B5-%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B5)--%7C-404-page-and-protection-of-the-admin-panel-(opening-the-admin-panel-using-a-unique-link))<br/>
 
 <br/><br/>
 -----
@@ -46,5 +46,6 @@ Table of contents: <br/>
 [14. How to add any database to gy](https://github.com/ssv32/gy/wiki/14.-%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%BB%D1%8E%D0%B1%D1%83%D1%8E-%D0%B1%D0%B0%D0%B7%D1%83-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B2-gy-%7C--How-to-add-any-database-to-gy)<br/>
 [15. Working with site pages (Website page builder)](https://github.com/ssv32/gy/wiki/15.-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81%D0%BE-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%D0%BC%D0%B8-%D1%81%D0%B0%D0%B9%D1%82%D0%B0-%7C-Working-with-site-pages-(Website-page-builder))<br/>
 [16. Class autoloading](https://github.com/ssv32/gy/wiki/16.-%D0%90%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2-%7C-Class-autoloading)<br/>
+[17. 404 page and protection of the admin panel (opening the admin panel using a unique link)](https://github.com/ssv32/gy/wiki/17.-404-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-%D0%B8-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0-%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%BA%D0%B8-(%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B8%D0%B5-%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B5)--%7C-404-page-and-protection-of-the-admin-panel-(opening-the-admin-panel-using-a-unique-link))<br/>
 
 <br/><br/>
